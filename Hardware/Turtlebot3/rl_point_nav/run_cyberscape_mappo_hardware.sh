@@ -116,9 +116,14 @@ else:
 json.dump(config, open(sys.argv[2], "w"), indent=4)
 EOF
 pgrep -f "hitl-comm-server.py" | xargs kill 2>/dev/null || true
+pkill -f "[m]ission_monitor.py" || true
 sleep 1
+rm -f "$DEMO_DIR/cyberscape_sender.log"   # the monitor shows this run's phases only
+(cd "$HERE/.." && CYBERSCAPE_ISAAC_SENDER_LOG="$DEMO_DIR/cyberscape_sender.log" MAPPO_AGENTS="http://$B1:8765,http://$B2:8765" \
+    nohup python3 -I mission_monitor.py > "$HERE/results/mission_monitor.log" 2>&1 < /dev/null &)
 echo
 echo "Plan: $PLAN"
+echo "Mission monitor (for the video): http://localhost:8780"
 echo "Open  http://localhost:5001/dashboard/index.html  and approve. Robots' logs: ssh ubuntu@IP tail -f /tmp/mappo_agent.log"
 echo "Sender log (phases): tail -f $DEMO_DIR/cyberscape_sender.log"
 echo "EMERGENCY STOP: curl -X POST http://$B1:8765/stop; curl -X POST http://$B2:8765/stop   (or switch the robots off)"
