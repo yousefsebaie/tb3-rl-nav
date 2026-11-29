@@ -1,0 +1,42 @@
+[CYBERSCAPE_MAPPO] TURTLEBOT3_1 ready: start=(0.10, -0.18, 0 deg) peer=192.168.137.143 survivors=[(4.2, 1.2)] gap=on; log /home/ubuntu/rl_point_nav/missions/20260506_205726_mappo_mission_TURTLEBOT3_1.csv
+[CYBERSCAPE_MAPPO] TURTLEBOT3_1 waiting for phases on port 8765
+[CYBERSCAPE_MAPPO] phase 1: TURTLEBOT3_1 -> (0.70, -0.10)
+[MAPPO_DRIVE] goal reached in 22 steps, 66 s, 0 gap hand-overs
+[CYBERSCAPE_MAPPO] phase 1 DONE: TURTLEBOT3_1=SUCCESS
+[CYBERSCAPE_MAPPO] phase 2: TURTLEBOT3_1 -> (1.40, -0.60)
+[MAPPO_DRIVE] goal reached in 32 steps, 93 s, 0 gap hand-overs
+[CYBERSCAPE_MAPPO] phase 2 DONE: TURTLEBOT3_1=SUCCESS
+[CYBERSCAPE_MAPPO] phase 3: TURTLEBOT3_1 -> (2.30, -0.45)
+[MAPPO_DRIVE] goal reached in 40 steps, 126 s, 0 gap hand-overs
+[CYBERSCAPE_MAPPO] phase 3 DONE: TURTLEBOT3_1=SUCCESS
+[CYBERSCAPE_MAPPO] phase 4: TURTLEBOT3_1 -> (2.95, -0.05)
+[MAPPO_DRIVE] goal reached in 32 steps, 153 s, 0 gap hand-overs
+[CYBERSCAPE_MAPPO] phase 4 DONE: TURTLEBOT3_1=SUCCESS
+[CYBERSCAPE_MAPPO] phase 5: TURTLEBOT3_1 -> (3.55, 0.15)
+[MAPPO_DRIVE] goal reached in 26 steps, 179 s, 0 gap hand-overs
+[CYBERSCAPE_MAPPO] phase 5 DONE: TURTLEBOT3_1=SUCCESS
+[CYBERSCAPE_MAPPO] phase 6: TURTLEBOT3_1 -> (3.80, 0.80)
+[MAPPO_DRIVE] goal reached in 36 steps, 212 s, 0 gap hand-overs
+[CYBERSCAPE_MAPPO] phase 6: TurtleBot3_1.scan_with_lidar() -> front=2.71m left=0.78m right=0.68m narrow_front=2.71m front_left=0.78m front_right=1.53m left_side=1.60m right_side=0.69m
+[CYBERSCAPE_MAPPO] phase 6: TurtleBot3_1.detect_with_camera('survivor') -> SURVIVOR DETECTED at (4.20, 1.20), 0.60 m away (1/1 found by TURTLEBOT3_1)
+[CYBERSCAPE_MAPPO] phase 6: TurtleBot3_1.communicate_with_apm('survivor found near (4.2, 1.2)') -> done
+[CYBERSCAPE_MAPPO] phase 6 DONE: TURTLEBOT3_1=SUCCESS
+[CYBERSCAPE_MAPPO] phase 7: TURTLEBOT3_1 -> (3.55, 0.15)
+[MAPPO_DRIVE] goal reached in 32 steps, 237 s, 0 gap hand-overs
+[CYBERSCAPE_MAPPO] phase 7 DONE: TURTLEBOT3_1=SUCCESS
+[CYBERSCAPE_MAPPO] phase 8: TURTLEBOT3_1 -> (2.95, -0.05)
+[MAPPO_DRIVE] goal reached in 26 steps, 263 s, 0 gap hand-overs
+[CYBERSCAPE_MAPPO] phase 8 DONE: TURTLEBOT3_1=SUCCESS
+[CYBERSCAPE_MAPPO] phase 9: TURTLEBOT3_1 -> (2.30, -0.45)
+[MAPPO_DRIVE] goal reached in 33 steps, 301 s, 0 gap hand-overs
+[CYBERSCAPE_MAPPO] phase 9 DONE: TURTLEBOT3_1=SUCCESS
+[CYBERSCAPE_MAPPO] phase 10: TURTLEBOT3_1 -> (1.40, -0.60)
+[MAPPO_DRIVE] goal reached in 47 steps, 340 s, 0 gap hand-overs
+[CYBERSCAPE_MAPPO] phase 10 DONE: TURTLEBOT3_1=SUCCESS
+[CYBERSCAPE_MAPPO] phase 11: TURTLEBOT3_1 -> (0.70, -0.10)
+[MAPPO_DRIVE] goal reached in 38 steps, 371 s, 0 gap hand-overs
+[CYBERSCAPE_MAPPO] phase 11 DONE: TURTLEBOT3_1=SUCCESS
+[CYBERSCAPE_MAPPO] phase 12: TURTLEBOT3_1 -> (0.10, -0.18)
+[MAPPO_DRIVE] goal reached in 35 steps, 399 s, 0 gap hand-overs
+[CYBERSCAPE_MAPPO] phase 12: TurtleBot3_1.communicate_with_apm('mission complete: survivor found, both robots out') -> done
+[CYBERSCAPE_MAPPO] phase 12 DONE: TURTLEBOT3_1=SUCCESS

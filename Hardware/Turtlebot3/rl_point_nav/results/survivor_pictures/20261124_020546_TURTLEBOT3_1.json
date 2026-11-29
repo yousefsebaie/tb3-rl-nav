@@ -1,0 +1,28 @@
+{
+ "survivor": false,
+ "which": null,
+ "confidence": 0.0,
+ "position_in_image": null,
+ "seen": {
+  "BOB": {
+   "visible": false,
+   "confidence": 0.0,
+   "position_in_image": null
+  },
+  "BOB2": {
+   "visible": false,
+   "confidence": 0.0,
+   "position_in_image": null
+  }
+ },
+ "reason": "The image shows an office setting with no visible signs of the yellow package or red bean bag that represent the survivors. The view is obstructed by office furniture and equipment, and the items on the floor do not match the description of the survivors.",
+ "model": "command-a-vision-07-2025",
+ "seconds": 4.3,
+ "picture": "20261124_020546_TURTLEBOT3_1.jpg",
+ "robot_pose": {
+  "robot": "TURTLEBOT3_1",
+  "x": "0",
+  "y": "0",
+  "yaw_deg": "0"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "survivor": false,
+ "which": null,
+ "confidence": 0.0,
+ "position_in_image": null,
+ "seen": {
+  "BOB": {
+   "visible": false,
+   "confidence": 0.0,
+   "position_in_image": null
+  },
+  "BOB2": {
+   "visible": false,
+   "confidence": 0.0,
+   "position_in_image": null
+  }
+ },
+ "reason": "The image does not contain any visible objects that match the descriptions of BOB (a yellow package or bag with a cartoon face and the name BOB drawn on it) or BOB2 (a red bean bag). The only prominent object in the image is a large yellow package, which does not have the distinguishing features of BOB.",
+ "model": "command-a-vision-07-2025",
+ "seconds": 4.4,
+ "picture": "20261124_021851_TURTLEBOT3_1.jpg",
+ "robot_pose": {
+  "robot": "TURTLEBOT3_1",
+  "x": "3.716",
+  "y": "0.773",
+  "yaw_deg": "46.6"
+ }
+}

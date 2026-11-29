@@ -1,0 +1,28 @@
+{
+ "survivor": false,
+ "which": null,
+ "confidence": 0.0,
+ "position_in_image": null,
+ "seen": {
+  "BOB": {
+   "visible": false,
+   "confidence": 0.0,
+   "position_in_image": null
+  },
+  "BOB2": {
+   "visible": false,
+   "confidence": 0.0,
+   "position_in_image": null
+  }
+ },
+ "reason": "The image does not contain any visible objects that match the description of BOB (a yellow package or bag with a cartoon face and the name BOB drawn on it) or BOB2 (a red bean bag). The scene appears to be an office environment with desks and chairs, and there is no indication of the presence of the specified survivors.",
+ "model": "command-a-vision-07-2025",
+ "seconds": 4.1,
+ "picture": "20261124_021859_TURTLEBOT3_1.jpg",
+ "robot_pose": {
+  "robot": "TURTLEBOT3_1",
+  "x": "3.716",
+  "y": "0.773",
+  "yaw_deg": "63.1"
+ }
+}

@@ -1,0 +1,23 @@
+[CYBERSCAPE_MAPPO] TURTLEBOT3_1 ready: start=(0.00, 0.00, 0 deg) peer=192.168.137.143 survivors=[(1.8, -1.2), (0.6, -1.2)] gap=on; log /home/ubuntu/rl_point_nav/missions/20260506_210815_mappo_mission_TURTLEBOT3_1.csv
+[CYBERSCAPE_MAPPO] TURTLEBOT3_1 waiting for phases on port 8765
+[CYBERSCAPE_MAPPO] phase 1: TURTLEBOT3_1 -> (1.40, 0.60)
+[MAPPO_DRIVE] TURTLEBOT3_1: no pose from the other robot for over 0.5 s (sent 496, received 484); holding still
+[MAPPO_DRIVE] TURTLEBOT3_1: no pose from the other robot for over 0.5 s (sent 856, received 844); holding still
+[MAPPO_DRIVE] goal reached in 75 steps, 97 s, 0 gap hand-overs
+[CYBERSCAPE_MAPPO] phase 1: TurtleBot3_1.scan_with_lidar() -> front=1.91m left=1.98m right=1.83m narrow_front=2.80m front_left=3.23m front_right=1.83m left_side=1.98m right_side=1.86m
+[CYBERSCAPE_MAPPO] phase 1 DONE: TURTLEBOT3_1=SUCCESS
+[CYBERSCAPE_MAPPO] phase 2: TURTLEBOT3_1 -> (1.60, -0.60)
+[MAPPO_DRIVE] TURTLEBOT3_1: no pose from the other robot for over 0.5 s (sent 1114, received 1101); holding still
+[MAPPO_DRIVE] goal reached in 52 steps, 140 s, 0 gap hand-overs
+[CYBERSCAPE_MAPPO] phase 2: TurtleBot3_1.scan_with_lidar() -> front=2.16m left=0.70m right=1.01m narrow_front=2.20m front_left=0.70m front_right=1.01m left_side=0.70m right_side=2.53m
+[CYBERSCAPE_MAPPO] phase 2: TurtleBot3_1.detect_with_camera('survivor') -> SURVIVOR DETECTED at (1.80, -1.20), 0.68 m away (1/2 found by TURTLEBOT3_1)
+[CYBERSCAPE_MAPPO] phase 2 DONE: TURTLEBOT3_1=SUCCESS
+[CYBERSCAPE_MAPPO] phase 3: TURTLEBOT3_1 holds its position
+[CYBERSCAPE_MAPPO] phase 3: TurtleBot3_1.scan_with_lidar() -> front=2.16m left=0.70m right=1.00m narrow_front=2.21m front_left=0.70m front_right=1.00m left_side=0.72m right_side=2.53m
+[CYBERSCAPE_MAPPO] phase 3 DONE: TURTLEBOT3_1=HOLD
+[CYBERSCAPE_MAPPO] phase 4: TURTLEBOT3_1 -> (0.00, 0.00)
+[MAPPO_DRIVE] goal reached in 83 steps, 252 s, 0 gap hand-overs
+[CYBERSCAPE_MAPPO] phase 4 DONE: TURTLEBOT3_1=SUCCESS
+[CYBERSCAPE_MAPPO] phase 5: TURTLEBOT3_1 holds its position
+[CYBERSCAPE_MAPPO] phase 5: TurtleBot3_1.communicate_with_apm('mission_complete') -> done
+[CYBERSCAPE_MAPPO] phase 5 DONE: TURTLEBOT3_1=HOLD

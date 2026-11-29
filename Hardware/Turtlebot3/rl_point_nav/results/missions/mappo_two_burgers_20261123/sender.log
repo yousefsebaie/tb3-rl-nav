@@ -1,0 +1,19 @@
+2026-11-23 23:54:16
+==============================
+Loaded approved plans ['MULTI_TURTLEBOT']: 5 phases; agents ['http://192.168.137.233:8765', 'http://192.168.137.143:8765']
+MAPPO hw sender: phase 1: TurtleBot3_1: TurtleBot3_1.move_to_point((1.4, 0.6)); TurtleBot3_1.scan_with_lidar()
+MAPPO hw sender: phase 1: TurtleBot3_2: TurtleBot3_2.move_to_point((0.6, 0.6)); TurtleBot3_2.scan_with_lidar()
+MAPPO robots completed phase 1: TURTLEBOT3_1=SUCCESS | TURTLEBOT3_2=SUCCESS
+MAPPO hw sender: phase 2: TurtleBot3_1: TurtleBot3_1.move_to_point((1.6, -0.6)); TurtleBot3_1.scan_with_lidar(); TurtleBot3_1.detect_with_camera('survivor')
+MAPPO hw sender: phase 2: TurtleBot3_2: TurtleBot3_2.scan_with_lidar()
+MAPPO robots completed phase 2: TURTLEBOT3_1=SUCCESS | TURTLEBOT3_2=HOLD
+MAPPO hw sender: phase 3: TurtleBot3_1: TurtleBot3_1.scan_with_lidar()
+MAPPO hw sender: phase 3: TurtleBot3_2: TurtleBot3_2.move_to_point((0.4, -0.6)); TurtleBot3_2.scan_with_lidar(); TurtleBot3_2.detect_with_camera('survivor')
+MAPPO robots completed phase 3: TURTLEBOT3_1=HOLD | TURTLEBOT3_2=SUCCESS
+MAPPO hw sender: phase 4: TurtleBot3_1: TurtleBot3_1.return_to_base()
+MAPPO hw sender: phase 4: TurtleBot3_2: TurtleBot3_2.return_to_base()
+MAPPO robots completed phase 4: TURTLEBOT3_1=SUCCESS | TURTLEBOT3_2=SUCCESS
+MAPPO hw sender: phase 5: TurtleBot3_1: TurtleBot3_1.communicate_with_apm('mission_complete')
+MAPPO hw sender: phase 5: TurtleBot3_2: hold
+MAPPO robots completed phase 5: TURTLEBOT3_1=HOLD | TURTLEBOT3_2=HOLD
+MAPPO mission complete

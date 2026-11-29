@@ -1,0 +1,20 @@
+[CYBERSCAPE_MAPPO] TURTLEBOT3_1 ready: start=(0.00, 0.00, 0 deg) peer=192.168.137.143 survivors=[(1.8, -1.2), (0.6, -1.2)] gap=on; log /home/ubuntu/rl_point_nav/missions/20260506_213651_mappo_mission_TURTLEBOT3_1.csv
+[CYBERSCAPE_MAPPO] TURTLEBOT3_1 waiting for phases on port 8765
+[CYBERSCAPE_MAPPO] phase 1: TURTLEBOT3_1 -> (1.40, 0.60)
+[MAPPO_DRIVE] goal reached in 78 steps, 107 s, 0 gap hand-overs
+[CYBERSCAPE_MAPPO] phase 1: TurtleBot3_1.scan_with_lidar() -> front=1.86m left=1.90m right=0.60m narrow_front=1.86m front_left=1.90m front_right=1.90m left_side=1.94m right_side=0.74m
+[CYBERSCAPE_MAPPO] phase 1 DONE: TURTLEBOT3_1=SUCCESS
+[CYBERSCAPE_MAPPO] phase 2: TURTLEBOT3_1 -> (1.60, -0.60)
+[MAPPO_DRIVE] goal reached in 52 steps, 150 s, 0 gap hand-overs
+[CYBERSCAPE_MAPPO] phase 2: TurtleBot3_1.scan_with_lidar() -> front=1.19m left=0.68m right=0.98m narrow_front=1.19m front_left=0.68m front_right=0.98m left_side=1.15m right_side=1.02m
+[CYBERSCAPE_MAPPO] phase 2: TurtleBot3_1.detect_with_camera('survivor') -> SURVIVOR DETECTED at (1.80, -1.20), 0.67 m away (1/2 found by TURTLEBOT3_1)
+[CYBERSCAPE_MAPPO] phase 2 DONE: TURTLEBOT3_1=SUCCESS
+[CYBERSCAPE_MAPPO] phase 3: TURTLEBOT3_1 holds its position
+[CYBERSCAPE_MAPPO] phase 3: TurtleBot3_1.scan_with_lidar() -> front=1.19m left=0.68m right=0.97m narrow_front=1.19m front_left=0.68m front_right=0.97m left_side=1.15m right_side=1.01m
+[CYBERSCAPE_MAPPO] phase 3 DONE: TURTLEBOT3_1=HOLD
+[CYBERSCAPE_MAPPO] phase 4: TURTLEBOT3_1 -> (0.00, 0.00)
+[MAPPO_DRIVE] goal reached in 79 steps, 257 s, 0 gap hand-overs
+[CYBERSCAPE_MAPPO] phase 4 DONE: TURTLEBOT3_1=SUCCESS
+[CYBERSCAPE_MAPPO] phase 5: TURTLEBOT3_1 holds its position
+[CYBERSCAPE_MAPPO] phase 5: TurtleBot3_1.communicate_with_apm('mission_complete') -> done
+[CYBERSCAPE_MAPPO] phase 5 DONE: TURTLEBOT3_1=HOLD
